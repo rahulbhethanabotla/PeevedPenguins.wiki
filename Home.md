@@ -22,13 +22,13 @@ Welcome to the PeevedPenguins wiki!
 ### Game Design
 
 #### Objective
-[Launch penguins at seals using a catapult]
+[PeevedPenguins is a physics based game involving the use of a catapult to launch penguins at seals. The game uses joint physics to simulate the workings of a catapult. Penguins are launched at the seals and a contact mask and force calculation is run to see whether the impact between the seals and the penguin or the ground is great enough to kill the seal.]
 
 #### Gameplay Mechanics
-[Usage of joints to create a functioning catapult based on torque physic mechanics]
+[This single player game involves using a catapult to launch penguins at seals using projectile motion and torque mechanics. The game gives you infinite ammo (infinite penguins) to complete the match. Killing all the seals leads you to the next level.]
 
 #### Level Design
-[Variably arrayed seals on ice cubes that need to be hit the by the penguins]
+[Levels are designed to provide the greatest amount of challenge for a player but remain easy enough such that only one penguin would be able to complete the level.]
 
 [Back to top ^](#)
 
@@ -37,10 +37,10 @@ Welcome to the PeevedPenguins wiki!
 ### Technical
 
 #### Scenes
-* [A main loading scene with a play button, a scene with catapults and background characters, and two level maps]
+* [A main loading scene with a play button appears first and when the player selects the play button, s/he is taken to the game scene. The game scene depicts the catapult and the supporting background animated characters (jumping penguins and a taunting polar bear). The game levels are loaded in to the right of the catapult scene and cycle through when the previous level has been beaten.]
 
 #### Controls/Input
-[Click and drag the catapult backwards to launch the penguins]
+[The player can click and drag the catapult backwards to launch the penguins at the seals. The camera follows the penguins motion and disengages when the penguin dies or travels off screen on a non-returning path.]
 
 #### Classes/SKS
 * Classes
@@ -56,15 +56,15 @@ Welcome to the PeevedPenguins wiki!
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planing your game_
-* [goals for the week]
+_planning your game_
+* [Successfully animate all the background characters and start on the joint physics mechanic for the catapult.]
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* [Finish the catapult joint mechanic and complete the switch between main scene and game scenes.]
 
 #### Week 3
-* [goals for the week]
+* [Polish the game and fix any small visual issues.]
 
 #### Week 4
 * [goals for the week, should be finishing all core gameplay]
